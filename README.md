@@ -41,3 +41,16 @@ A C++ console-based MVP for a Smart Parking Lot System. It demonstrates vehicle 
 
 # MVP-2
 Building upon MVP 1, this version introduces the Live Availability feature. The parking lot capacity has been expanded to 6 slots (2 per vehicle type) to demonstrate this. Users can now select option 3 to view a real-time dashboard of every slot, showing whether it is currently [ FREE ] or [ OCCUPIED by 'plate' ].
+
+# Final (MVP-3)
+This final iteration completes the core requirements of the Smart Parking Lot project. The system now supports:
+
+Park Vehicle: Auto-allocates the first available slot for Bikes, Cars, and Trucks.
+
+Unpark Vehicle: Generates an automated, time-based bill (min. 1 hour) and frees the slot.
+
+Live Availability: Displays real-time status of all slots (FREE or OCCUPIED).
+
+Vehicle Search: Locates a vehicle's exact slot using its license plate.
+
+Clean Exit: Safely terminates the console application.
